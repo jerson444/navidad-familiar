@@ -1,0 +1,956 @@
+[
+  {
+    "id": "Azul-01",
+    "color": "Azul",
+    "number": 1,
+    "src": "/images/Azul/azul-01.webp"
+  },
+  {
+    "id": "Azul-02",
+    "color": "Azul",
+    "number": 2,
+    "src": "/images/Azul/azul-02.webp"
+  },
+  {
+    "id": "Azul-03",
+    "color": "Azul",
+    "number": 3,
+    "src": "/images/Azul/azul-03.webp"
+  },
+  {
+    "id": "Azul-04",
+    "color": "Azul",
+    "number": 4,
+    "src": "/images/Azul/azul-04.webp"
+  },
+  {
+    "id": "Azul-05",
+    "color": "Azul",
+    "number": 5,
+    "src": "/images/Azul/azul-05.webp"
+  },
+  {
+    "id": "Azul-06",
+    "color": "Azul",
+    "number": 6,
+    "src": "/images/Azul/azul-06.webp"
+  },
+  {
+    "id": "Azul-07",
+    "color": "Azul",
+    "number": 7,
+    "src": "/images/Azul/azul-07.webp"
+  },
+  {
+    "id": "Azul-08",
+    "color": "Azul",
+    "number": 8,
+    "src": "/images/Azul/azul-08.webp"
+  },
+  {
+    "id": "Azul-09",
+    "color": "Azul",
+    "number": 9,
+    "src": "/images/Azul/azul-09.webp"
+  },
+  {
+    "id": "Azul-10",
+    "color": "Azul",
+    "number": 10,
+    "src": "/images/Azul/azul-10.webp"
+  },
+  {
+    "id": "Azul-11",
+    "color": "Azul",
+    "number": 11,
+    "src": "/images/Azul/azul-11.webp"
+  },
+  {
+    "id": "Azul-12",
+    "color": "Azul",
+    "number": 12,
+    "src": "/images/Azul/azul-12.webp"
+  },
+  {
+    "id": "Azul-13",
+    "color": "Azul",
+    "number": 13,
+    "src": "/images/Azul/azul-13.webp"
+  },
+  {
+    "id": "Azul-14",
+    "color": "Azul",
+    "number": 14,
+    "src": "/images/Azul/azul-14.webp"
+  },
+  {
+    "id": "Azul-15",
+    "color": "Azul",
+    "number": 15,
+    "src": "/images/Azul/azul-15.webp"
+  },
+  {
+    "id": "Azul-16",
+    "color": "Azul",
+    "number": 16,
+    "src": "/images/Azul/azul-16.webp"
+  },
+  {
+    "id": "Azul-17",
+    "color": "Azul",
+    "number": 17,
+    "src": "/images/Azul/azul-17.webp"
+  },
+  {
+    "id": "Azul-18",
+    "color": "Azul",
+    "number": 18,
+    "src": "/images/Azul/azul-18.webp"
+  },
+  {
+    "id": "Azul-19",
+    "color": "Azul",
+    "number": 19,
+    "src": "/images/Azul/azul-19.webp"
+  },
+  {
+    "id": "Azul-20",
+    "color": "Azul",
+    "number": 20,
+    "src": "/images/Azul/azul-20.webp"
+  },
+  {
+    "id": "Azul-21",
+    "color": "Azul",
+    "number": 21,
+    "src": "/images/Azul/azul-21.webp"
+  },
+  {
+    "id": "Azul-22",
+    "color": "Azul",
+    "number": 22,
+    "src": "/images/Azul/azul-22.webp"
+  },
+  {
+    "id": "Azul-23",
+    "color": "Azul",
+    "number": 23,
+    "src": "/images/Azul/azul-23.webp"
+  },
+  {
+    "id": "Azul-24",
+    "color": "Azul",
+    "number": 24,
+    "src": "/images/Azul/azul-24.webp"
+  },
+  {
+    "id": "Azul-25",
+    "color": "Azul",
+    "number": 25,
+    "src": "/images/Azul/azul-25.webp"
+  },
+  {
+    "id": "Azul-26",
+    "color": "Azul",
+    "number": 26,
+    "src": "/images/Azul/azul-26.webp"
+  },
+  {
+    "id": "Azul-27",
+    "color": "Azul",
+    "number": 27,
+    "src": "/images/Azul/azul-27.webp"
+  },
+  {
+    "id": "Azul-28",
+    "color": "Azul",
+    "number": 28,
+    "src": "/images/Azul/azul-28.webp"
+  },
+  {
+    "id": "Azul-29",
+    "color": "Azul",
+    "number": 29,
+    "src": "/images/Azul/azul-29.webp"
+  },
+  {
+    "id": "Azul-30",
+    "color": "Azul",
+    "number": 30,
+    "src": "/images/Azul/azul-30.webp"
+  },
+  {
+    "id": "Azul-31",
+    "color": "Azul",
+    "number": 31,
+    "src": "/images/Azul/azul-31.webp"
+  },
+  {
+    "id": "Azul-32",
+    "color": "Azul",
+    "number": 32,
+    "src": "/images/Azul/azul-32.webp"
+  },
+  {
+    "id": "Azul-33",
+    "color": "Azul",
+    "number": 33,
+    "src": "/images/Azul/azul-33.webp"
+  },
+  {
+    "id": "Azul-34",
+    "color": "Azul",
+    "number": 34,
+    "src": "/images/Azul/azul-34.webp"
+  },
+  {
+    "id": "Azul-35",
+    "color": "Azul",
+    "number": 35,
+    "src": "/images/Azul/azul-35.webp"
+  },
+  {
+    "id": "Azul-36",
+    "color": "Azul",
+    "number": 36,
+    "src": "/images/Azul/azul-36.webp"
+  },
+  {
+    "id": "Blanca-01",
+    "color": "Blanca",
+    "number": 1,
+    "src": "/images/Blanca/blanca-01.webp"
+  },
+  {
+    "id": "Blanca-02",
+    "color": "Blanca",
+    "number": 2,
+    "src": "/images/Blanca/blanca-02.webp"
+  },
+  {
+    "id": "Blanca-03",
+    "color": "Blanca",
+    "number": 3,
+    "src": "/images/Blanca/blanca-03.webp"
+  },
+  {
+    "id": "Blanca-04",
+    "color": "Blanca",
+    "number": 4,
+    "src": "/images/Blanca/blanca-04.webp"
+  },
+  {
+    "id": "Blanca-05",
+    "color": "Blanca",
+    "number": 5,
+    "src": "/images/Blanca/blanca-05.webp"
+  },
+  {
+    "id": "Blanca-06",
+    "color": "Blanca",
+    "number": 6,
+    "src": "/images/Blanca/blanca-06.webp"
+  },
+  {
+    "id": "Blanca-07",
+    "color": "Blanca",
+    "number": 7,
+    "src": "/images/Blanca/blanca-07.webp"
+  },
+  {
+    "id": "Blanca-08",
+    "color": "Blanca",
+    "number": 8,
+    "src": "/images/Blanca/blanca-08.webp"
+  },
+  {
+    "id": "Blanca-09",
+    "color": "Blanca",
+    "number": 9,
+    "src": "/images/Blanca/blanca-09.webp"
+  },
+  {
+    "id": "Blanca-10",
+    "color": "Blanca",
+    "number": 10,
+    "src": "/images/Blanca/blanca-10.webp"
+  },
+  {
+    "id": "Blanca-11",
+    "color": "Blanca",
+    "number": 11,
+    "src": "/images/Blanca/blanca-11.webp"
+  },
+  {
+    "id": "Blanca-12",
+    "color": "Blanca",
+    "number": 12,
+    "src": "/images/Blanca/blanca-12.webp"
+  },
+  {
+    "id": "Blanca-13",
+    "color": "Blanca",
+    "number": 13,
+    "src": "/images/Blanca/blanca-13.webp"
+  },
+  {
+    "id": "Blanca-14",
+    "color": "Blanca",
+    "number": 14,
+    "src": "/images/Blanca/blanca-14.webp"
+  },
+  {
+    "id": "Blanca-15",
+    "color": "Blanca",
+    "number": 15,
+    "src": "/images/Blanca/blanca-15.webp"
+  },
+  {
+    "id": "Blanca-16",
+    "color": "Blanca",
+    "number": 16,
+    "src": "/images/Blanca/blanca-16.webp"
+  },
+  {
+    "id": "Blanca-17",
+    "color": "Blanca",
+    "number": 17,
+    "src": "/images/Blanca/blanca-17.webp"
+  },
+  {
+    "id": "Blanca-18",
+    "color": "Blanca",
+    "number": 18,
+    "src": "/images/Blanca/blanca-18.webp"
+  },
+  {
+    "id": "Blanca-19",
+    "color": "Blanca",
+    "number": 19,
+    "src": "/images/Blanca/blanca-19.webp"
+  },
+  {
+    "id": "Blanca-20",
+    "color": "Blanca",
+    "number": 20,
+    "src": "/images/Blanca/blanca-20.webp"
+  },
+  {
+    "id": "Negra-01",
+    "color": "Negra",
+    "number": 1,
+    "src": "/images/Negra/negra-01.webp"
+  },
+  {
+    "id": "Negra-02",
+    "color": "Negra",
+    "number": 2,
+    "src": "/images/Negra/negra-02.webp"
+  },
+  {
+    "id": "Negra-03",
+    "color": "Negra",
+    "number": 3,
+    "src": "/images/Negra/negra-03.webp"
+  },
+  {
+    "id": "Negra-04",
+    "color": "Negra",
+    "number": 4,
+    "src": "/images/Negra/negra-04.webp"
+  },
+  {
+    "id": "Negra-05",
+    "color": "Negra",
+    "number": 5,
+    "src": "/images/Negra/negra-05.webp"
+  },
+  {
+    "id": "Negra-06",
+    "color": "Negra",
+    "number": 6,
+    "src": "/images/Negra/negra-06.webp"
+  },
+  {
+    "id": "Negra-07",
+    "color": "Negra",
+    "number": 7,
+    "src": "/images/Negra/negra-07.webp"
+  },
+  {
+    "id": "Negra-08",
+    "color": "Negra",
+    "number": 8,
+    "src": "/images/Negra/negra-08.webp"
+  },
+  {
+    "id": "Negra-09",
+    "color": "Negra",
+    "number": 9,
+    "src": "/images/Negra/negra-09.webp"
+  },
+  {
+    "id": "Negra-10",
+    "color": "Negra",
+    "number": 10,
+    "src": "/images/Negra/negra-10.webp"
+  },
+  {
+    "id": "Negra-11",
+    "color": "Negra",
+    "number": 11,
+    "src": "/images/Negra/negra-11.webp"
+  },
+  {
+    "id": "Negra-12",
+    "color": "Negra",
+    "number": 12,
+    "src": "/images/Negra/negra-12.webp"
+  },
+  {
+    "id": "Negra-13",
+    "color": "Negra",
+    "number": 13,
+    "src": "/images/Negra/negra-13.webp"
+  },
+  {
+    "id": "Negra-14",
+    "color": "Negra",
+    "number": 14,
+    "src": "/images/Negra/negra-14.webp"
+  },
+  {
+    "id": "Negra-15",
+    "color": "Negra",
+    "number": 15,
+    "src": "/images/Negra/negra-15.webp"
+  },
+  {
+    "id": "Negra-16",
+    "color": "Negra",
+    "number": 16,
+    "src": "/images/Negra/negra-16.webp"
+  },
+  {
+    "id": "Negra-17",
+    "color": "Negra",
+    "number": 17,
+    "src": "/images/Negra/negra-17.webp"
+  },
+  {
+    "id": "Negra-18",
+    "color": "Negra",
+    "number": 18,
+    "src": "/images/Negra/negra-18.webp"
+  },
+  {
+    "id": "Negra-19",
+    "color": "Negra",
+    "number": 19,
+    "src": "/images/Negra/negra-19.webp"
+  },
+  {
+    "id": "Negra-20",
+    "color": "Negra",
+    "number": 20,
+    "src": "/images/Negra/negra-20.webp"
+  },
+  {
+    "id": "Negra-21",
+    "color": "Negra",
+    "number": 21,
+    "src": "/images/Negra/negra-21.webp"
+  },
+  {
+    "id": "Negra-22",
+    "color": "Negra",
+    "number": 22,
+    "src": "/images/Negra/negra-22.webp"
+  },
+  {
+    "id": "Roja-01",
+    "color": "Roja",
+    "number": 1,
+    "src": "/images/Roja/roja-01.webp"
+  },
+  {
+    "id": "Roja-02",
+    "color": "Roja",
+    "number": 2,
+    "src": "/images/Roja/roja-02.webp"
+  },
+  {
+    "id": "Roja-03",
+    "color": "Roja",
+    "number": 3,
+    "src": "/images/Roja/roja-03.webp"
+  },
+  {
+    "id": "Roja-04",
+    "color": "Roja",
+    "number": 4,
+    "src": "/images/Roja/roja-04.webp"
+  },
+  {
+    "id": "Roja-05",
+    "color": "Roja",
+    "number": 5,
+    "src": "/images/Roja/roja-05.webp"
+  },
+  {
+    "id": "Roja-06",
+    "color": "Roja",
+    "number": 6,
+    "src": "/images/Roja/roja-06.webp"
+  },
+  {
+    "id": "Roja-07",
+    "color": "Roja",
+    "number": 7,
+    "src": "/images/Roja/roja-07.webp"
+  },
+  {
+    "id": "Roja-08",
+    "color": "Roja",
+    "number": 8,
+    "src": "/images/Roja/roja-08.webp"
+  },
+  {
+    "id": "Roja-09",
+    "color": "Roja",
+    "number": 9,
+    "src": "/images/Roja/roja-09.webp"
+  },
+  {
+    "id": "Roja-10",
+    "color": "Roja",
+    "number": 10,
+    "src": "/images/Roja/roja-10.webp"
+  },
+  {
+    "id": "Roja-11",
+    "color": "Roja",
+    "number": 11,
+    "src": "/images/Roja/roja-11.webp"
+  },
+  {
+    "id": "Roja-12",
+    "color": "Roja",
+    "number": 12,
+    "src": "/images/Roja/roja-12.webp"
+  },
+  {
+    "id": "Roja-13",
+    "color": "Roja",
+    "number": 13,
+    "src": "/images/Roja/roja-13.webp"
+  },
+  {
+    "id": "Roja-14",
+    "color": "Roja",
+    "number": 14,
+    "src": "/images/Roja/roja-14.webp"
+  },
+  {
+    "id": "Roja-15",
+    "color": "Roja",
+    "number": 15,
+    "src": "/images/Roja/roja-15.webp"
+  },
+  {
+    "id": "Roja-16",
+    "color": "Roja",
+    "number": 16,
+    "src": "/images/Roja/roja-16.webp"
+  },
+  {
+    "id": "Roja-17",
+    "color": "Roja",
+    "number": 17,
+    "src": "/images/Roja/roja-17.webp"
+  },
+  {
+    "id": "Roja-18",
+    "color": "Roja",
+    "number": 18,
+    "src": "/images/Roja/roja-18.webp"
+  },
+  {
+    "id": "Roja-19",
+    "color": "Roja",
+    "number": 19,
+    "src": "/images/Roja/roja-19.webp"
+  },
+  {
+    "id": "Roja-20",
+    "color": "Roja",
+    "number": 20,
+    "src": "/images/Roja/roja-20.webp"
+  },
+  {
+    "id": "Roja-21",
+    "color": "Roja",
+    "number": 21,
+    "src": "/images/Roja/roja-21.webp"
+  },
+  {
+    "id": "Roja-22",
+    "color": "Roja",
+    "number": 22,
+    "src": "/images/Roja/roja-22.webp"
+  },
+  {
+    "id": "Roja-23",
+    "color": "Roja",
+    "number": 23,
+    "src": "/images/Roja/roja-23.webp"
+  },
+  {
+    "id": "Roja-24",
+    "color": "Roja",
+    "number": 24,
+    "src": "/images/Roja/roja-24.webp"
+  },
+  {
+    "id": "Roja-25",
+    "color": "Roja",
+    "number": 25,
+    "src": "/images/Roja/roja-25.webp"
+  },
+  {
+    "id": "Roja-26",
+    "color": "Roja",
+    "number": 26,
+    "src": "/images/Roja/roja-26.webp"
+  },
+  {
+    "id": "Roja-27",
+    "color": "Roja",
+    "number": 27,
+    "src": "/images/Roja/roja-27.webp"
+  },
+  {
+    "id": "Roja-28",
+    "color": "Roja",
+    "number": 28,
+    "src": "/images/Roja/roja-28.webp"
+  },
+  {
+    "id": "Roja-29",
+    "color": "Roja",
+    "number": 29,
+    "src": "/images/Roja/roja-29.webp"
+  },
+  {
+    "id": "Roja-30",
+    "color": "Roja",
+    "number": 30,
+    "src": "/images/Roja/roja-30.webp"
+  },
+  {
+    "id": "Roja-31",
+    "color": "Roja",
+    "number": 31,
+    "src": "/images/Roja/roja-31.webp"
+  },
+  {
+    "id": "Roja-32",
+    "color": "Roja",
+    "number": 32,
+    "src": "/images/Roja/roja-32.webp"
+  },
+  {
+    "id": "Roja-33",
+    "color": "Roja",
+    "number": 33,
+    "src": "/images/Roja/roja-33.webp"
+  },
+  {
+    "id": "Verde-01",
+    "color": "Verde",
+    "number": 1,
+    "src": "/images/Verde/verde-01.webp"
+  },
+  {
+    "id": "Verde-02",
+    "color": "Verde",
+    "number": 2,
+    "src": "/images/Verde/verde-02.webp"
+  },
+  {
+    "id": "Verde-03",
+    "color": "Verde",
+    "number": 3,
+    "src": "/images/Verde/verde-03.webp"
+  },
+  {
+    "id": "Verde-04",
+    "color": "Verde",
+    "number": 4,
+    "src": "/images/Verde/verde-04.webp"
+  },
+  {
+    "id": "Verde-05",
+    "color": "Verde",
+    "number": 5,
+    "src": "/images/Verde/verde-05.webp"
+  },
+  {
+    "id": "Verde-06",
+    "color": "Verde",
+    "number": 6,
+    "src": "/images/Verde/verde-06.webp"
+  },
+  {
+    "id": "Verde-07",
+    "color": "Verde",
+    "number": 7,
+    "src": "/images/Verde/verde-07.webp"
+  },
+  {
+    "id": "Verde-08",
+    "color": "Verde",
+    "number": 8,
+    "src": "/images/Verde/verde-08.webp"
+  },
+  {
+    "id": "Verde-09",
+    "color": "Verde",
+    "number": 9,
+    "src": "/images/Verde/verde-09.webp"
+  },
+  {
+    "id": "Verde-10",
+    "color": "Verde",
+    "number": 10,
+    "src": "/images/Verde/verde-10.webp"
+  },
+  {
+    "id": "Verde-11",
+    "color": "Verde",
+    "number": 11,
+    "src": "/images/Verde/verde-11.webp"
+  },
+  {
+    "id": "Verde-12",
+    "color": "Verde",
+    "number": 12,
+    "src": "/images/Verde/verde-12.webp"
+  },
+  {
+    "id": "Verde-13",
+    "color": "Verde",
+    "number": 13,
+    "src": "/images/Verde/verde-13.webp"
+  },
+  {
+    "id": "Verde-14",
+    "color": "Verde",
+    "number": 14,
+    "src": "/images/Verde/verde-14.webp"
+  },
+  {
+    "id": "Verde-15",
+    "color": "Verde",
+    "number": 15,
+    "src": "/images/Verde/verde-15.webp"
+  },
+  {
+    "id": "Verde-16",
+    "color": "Verde",
+    "number": 16,
+    "src": "/images/Verde/verde-16.webp"
+  },
+  {
+    "id": "Verde-17",
+    "color": "Verde",
+    "number": 17,
+    "src": "/images/Verde/verde-17.webp"
+  },
+  {
+    "id": "Verde-18",
+    "color": "Verde",
+    "number": 18,
+    "src": "/images/Verde/verde-18.webp"
+  },
+  {
+    "id": "Verde-19",
+    "color": "Verde",
+    "number": 19,
+    "src": "/images/Verde/verde-19.webp"
+  },
+  {
+    "id": "Verde-20",
+    "color": "Verde",
+    "number": 20,
+    "src": "/images/Verde/verde-20.webp"
+  },
+  {
+    "id": "Verde-21",
+    "color": "Verde",
+    "number": 21,
+    "src": "/images/Verde/verde-21.webp"
+  },
+  {
+    "id": "Verde-22",
+    "color": "Verde",
+    "number": 22,
+    "src": "/images/Verde/verde-22.webp"
+  },
+  {
+    "id": "Verde-23",
+    "color": "Verde",
+    "number": 23,
+    "src": "/images/Verde/verde-23.webp"
+  },
+  {
+    "id": "Verde-24",
+    "color": "Verde",
+    "number": 24,
+    "src": "/images/Verde/verde-24.webp"
+  },
+  {
+    "id": "Verde-25",
+    "color": "Verde",
+    "number": 25,
+    "src": "/images/Verde/verde-25.webp"
+  },
+  {
+    "id": "Verde-26",
+    "color": "Verde",
+    "number": 26,
+    "src": "/images/Verde/verde-26.webp"
+  },
+  {
+    "id": "Verde-27",
+    "color": "Verde",
+    "number": 27,
+    "src": "/images/Verde/verde-27.webp"
+  },
+  {
+    "id": "Verde-28",
+    "color": "Verde",
+    "number": 28,
+    "src": "/images/Verde/verde-28.webp"
+  },
+  {
+    "id": "Verde-29",
+    "color": "Verde",
+    "number": 29,
+    "src": "/images/Verde/verde-29.webp"
+  },
+  {
+    "id": "Verde-30",
+    "color": "Verde",
+    "number": 30,
+    "src": "/images/Verde/verde-30.webp"
+  },
+  {
+    "id": "Verde-31",
+    "color": "Verde",
+    "number": 31,
+    "src": "/images/Verde/verde-31.webp"
+  },
+  {
+    "id": "Verde-32",
+    "color": "Verde",
+    "number": 32,
+    "src": "/images/Verde/verde-32.webp"
+  },
+  {
+    "id": "Verde-33",
+    "color": "Verde",
+    "number": 33,
+    "src": "/images/Verde/verde-33.webp"
+  },
+  {
+    "id": "Verde-34",
+    "color": "Verde",
+    "number": 34,
+    "src": "/images/Verde/verde-34.webp"
+  },
+  {
+    "id": "Verde-35",
+    "color": "Verde",
+    "number": 35,
+    "src": "/images/Verde/verde-35.webp"
+  },
+  {
+    "id": "Verde-36",
+    "color": "Verde",
+    "number": 36,
+    "src": "/images/Verde/verde-36.webp"
+  },
+  {
+    "id": "Verde-37",
+    "color": "Verde",
+    "number": 37,
+    "src": "/images/Verde/verde-37.webp"
+  },
+  {
+    "id": "Verde-38",
+    "color": "Verde",
+    "number": 38,
+    "src": "/images/Verde/verde-38.webp"
+  },
+  {
+    "id": "Verde-39",
+    "color": "Verde",
+    "number": 39,
+    "src": "/images/Verde/verde-39.webp"
+  },
+  {
+    "id": "Verde-40",
+    "color": "Verde",
+    "number": 40,
+    "src": "/images/Verde/verde-40.webp"
+  },
+  {
+    "id": "Verde-41",
+    "color": "Verde",
+    "number": 41,
+    "src": "/images/Verde/verde-41.webp"
+  },
+  {
+    "id": "Verde-42",
+    "color": "Verde",
+    "number": 42,
+    "src": "/images/Verde/verde-42.webp"
+  },
+  {
+    "id": "Verde-43",
+    "color": "Verde",
+    "number": 43,
+    "src": "/images/Verde/verde-43.webp"
+  },
+  {
+    "id": "Verde-44",
+    "color": "Verde",
+    "number": 44,
+    "src": "/images/Verde/verde-44.webp"
+  },
+  {
+    "id": "Verde-45",
+    "color": "Verde",
+    "number": 45,
+    "src": "/images/Verde/verde-45.webp"
+  },
+  {
+    "id": "Verde-46",
+    "color": "Verde",
+    "number": 46,
+    "src": "/images/Verde/verde-46.webp"
+  },
+  {
+    "id": "Verde-47",
+    "color": "Verde",
+    "number": 47,
+    "src": "/images/Verde/verde-47.webp"
+  },
+  {
+    "id": "Verde-48",
+    "color": "Verde",
+    "number": 48,
+    "src": "/images/Verde/verde-48.webp"
+  }
+]

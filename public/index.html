@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#153f32" />
+  <meta name="description" content="Catálogo y votación de camisetas navideñas de la familia." />
+  <title>Navidad Familiar 🎄</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="/config.js"></script>
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Navidad Familiar inicio"><span class="brand-mark">✦</span><span>Navidad <b>Familiar</b></span></a>
+    <span class="year-pill">NAVIDAD 2026</span>
+  </header>
+
+  <main>
+    <section id="welcome" class="welcome-screen">
+      <div class="hero-art" aria-hidden="true"><span class="spark s1">✦</span><span class="spark s2">✧</span><span class="hero-tree">🎄</span><span class="spark s3">✦</span></div>
+      <div class="welcome-copy">
+        <p class="eyebrow">UNA TRADICIÓN QUE ELEGIMOS ENTRE TODOS</p>
+        <h1>La Navidad se viste<br><em>en familia.</em></h1>
+        <p class="intro">Explora los diseños, elige tus camisetas favoritas y ayúdanos a escoger la camiseta de esta Navidad.</p>
+        <form id="name-form" class="name-form">
+          <label for="person-name">Primero, ¿cómo te llamas?</label>
+          <input id="person-name" name="name" type="text" maxlength="60" minlength="2" placeholder="Tu nombre y apellido" autocomplete="name" required />
+          <button class="btn btn-primary btn-wide" type="submit">Entrar al catálogo <span>→</span></button>
+        </form>
+        <p class="privacy-note">No necesitas crear una cuenta ni contraseña.</p>
+      </div>
+      <div class="hero-footer"><span>✦</span> CINCO COLORES · MUCHOS DISEÑOS · UNA ELECCIÓN FAMILIAR <span>✦</span></div>
+    </section>
+
+    <section id="app-screen" class="app-screen hidden">
+      <div class="welcome-strip"><div><p class="eyebrow">¡QUÉ BUENO TENERTE AQUÍ!</p><h1>Hola, <span id="hello-name">familia</span> <span class="wave">✦</span></h1><p>Encuentra tu diseño favorito para esta Navidad.</p></div><button id="change-name" class="text-button">Cambiar nombre</button></div>
+      <div id="connection-note" class="notice hidden"></div>
+      <nav class="main-tabs" aria-label="Secciones">
+        <button class="tab active" data-tab="catalog">Catálogo</button>
+        <button class="tab" data-tab="vote">Mi votación</button>
+        <button class="tab" data-tab="results">Resultados</button>
+      </nav>
+
+      <section id="panel-catalog" class="panel">
+        <div class="section-heading"><div><p class="eyebrow">159 DISEÑOS PARA ELEGIR</p><h2>Explora el catálogo</h2></div><span class="count-chip" id="catalog-count">159 camisetas</span></div>
+        <div id="catalog-filters" class="color-filters"></div>
+        <div id="catalog-grid" class="shirt-grid"></div>
+      </section>
+
+      <section id="panel-vote" class="panel hidden">
+        <div class="section-heading"><div><p class="eyebrow" id="vote-eyebrow">RONDA 1 · CINCO ELECCIONES</p><h2 id="vote-title">Elige una por color</h2></div><span class="count-chip" id="vote-progress">0 de 5 elegidas</span></div>
+        <div id="stage-message" class="stage-message hidden"></div>
+        <div id="vote-workflow">
+          <div id="vote-color-steps" class="vote-color-steps"></div>
+          <p class="helper-text" id="vote-instruction">Selecciona tu camiseta favorita de este color. Puedes cambiar tu elección antes de enviar los votos.</p>
+          <div id="vote-grid" class="shirt-grid"></div>
+          <div class="vote-navigation"><button id="previous-color" class="btn btn-light">← Anterior</button><button id="next-color" class="btn btn-primary">Siguiente color →</button></div>
+          <button id="submit-round1" class="btn btn-primary btn-wide submit-vote" disabled>Enviar mis 5 elecciones</button>
+        </div>
+        <div id="final-workflow" class="hidden">
+          <p class="helper-text">Las cinco camisetas finalistas están aquí. Elige la que más te guste.</p>
+          <div id="final-grid" class="shirt-grid"></div>
+          <button id="submit-final" class="btn btn-primary btn-wide submit-vote" disabled>Confirmar mi voto final</button>
+        </div>
+      </section>
+
+      <section id="panel-results" class="panel hidden">
+        <div class="section-heading"><div><p class="eyebrow">LA ELECCIÓN DE LA FAMILIA</p><h2>Así vamos</h2></div><button id="refresh-results" class="text-button">↻ Actualizar</button></div>
+        <div class="stats-summary"><div class="stat-card"><span>Participantes</span><strong id="participant-total">—</strong></div><div class="stat-card"><span>Votos registrados</span><strong id="vote-total">—</strong></div></div>
+        <div id="results-content" class="results-content"><p class="muted">Cargando resultados…</p></div>
+        <p class="results-footnote">Los resultados muestran el total de votos por diseño. No se publican los nombres ni las elecciones individuales.</p>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>🎄</span><span>Hecho con cariño para <b>Navidad Familiar</b></span><span>✦</span></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="image-modal" class="image-modal hidden" role="dialog" aria-modal="true" aria-label="Vista ampliada"><button id="close-modal" class="modal-close" aria-label="Cerrar">×</button><img id="modal-image" alt="Camiseta ampliada"><div id="modal-caption" class="modal-caption"></div></div>
+</body>
+</html>
